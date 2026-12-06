@@ -1,0 +1,56 @@
+name: retrivo
+description: "This is a simple lost and found app built in flutter for practice purpose"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.7.0
+  firebase_auth: ^5.3.2
+  google_sign_in: ^6.2.2
+  cloud_firestore: ^5.4.5
+  the_apple_sign_in: ^1.1.1
+  image_picker: ^1.1.2
+  provider: ^6.1.2
+  http: ^1.2.2
+  cloudinary: ^1.2.0
+  flutter_dotenv: ^5.2.1
+  google_fonts: ^6.3.3
+  timeago: ^3.7.0
+  font_awesome_flutter: ^11.0.0
+  share_plus: ^10.1.2
+  path_provider: ^2.1.5
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "images/icon.png"
+  adaptive_icon_background: "#E0746E"
+  adaptive_icon_foreground: "images/icon.png"
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-VariableFont_opsz,wght.ttf
+        - asset: assets/fonts/Inter-Italic-VariableFont_opsz,wght.ttf
+          style: italic
+
+  assets:
+    - .env
+    - images/
+    - assets/fonts/

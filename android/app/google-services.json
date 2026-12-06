@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "103117479074",
+    "project_id": "retrivo-786bf",
+    "storage_bucket": "retrivo-786bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:103117479074:android:83e09067178284be5d4bfb",
+        "android_client_info": {
+          "package_name": "com.retrivo.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATeuBO7QrJAChm7s-kox4oo-QwSRnI8vg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
